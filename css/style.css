@@ -237,15 +237,6 @@ main {
   display: block;
 }
 
-/*
- * 高解像度ズーム用
- *
- * 以前：
- * font-size: 8rem → scale(13)
- *
- * 今回：
- * font-size: 104rem → scale(約0.077) → scale(1)
- */
 .fv__title {
   position: absolute;
   top: 44%;
@@ -343,7 +334,7 @@ main {
   font-size: 2.6rem;
   font-weight: 500;
   line-height: 1;
-  letter-spacing: .2em;
+  letter-spacing: .05em;
 }
 
 .philosophy__title {
@@ -369,6 +360,506 @@ main {
   margin-top: 1em;
 }
 
+
+/* ========================================
+   SERVICE
+======================================== */
+.service {
+  position: relative;
+  display: grid;
+  grid-template-columns: 58% 42%;
+  width: 100%;
+  background: #010000;
+  overflow: hidden;
+  padding: 4rem 0;
+}
+
+.service__image {
+  position: relative;
+  width: 100%;
+  background: #211918;
+  overflow: hidden;
+}
+
+.service__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.service__contents {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  color: var(--color-main);
+}
+
+.service__contents-inner {
+  width: 100%;
+  padding: 6rem 8% 6rem 10%;
+}
+
+.service__en {
+  margin-bottom: 4rem;
+  font-family: var(--font-en);
+  font-size: 2.6rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: .05em;
+}
+
+.service__title {
+  margin: 0;
+  font-size: 4.8rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: .05em;
+}
+
+.service__title span {
+  display: block;
+}
+
+.service__text {
+  margin-top: 4rem;
+  color: var(--color-white);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2;
+  letter-spacing: .05em;
+}
+
+/* ========================================
+   EQUIPMENT
+======================================== */
+.equipment {
+  position: relative;
+  width: 100%;
+  color: var(--color-main);
+  background: #FFE100;
+  overflow: hidden;
+}
+.equipment__inner {
+  width: 100%;
+  padding: 12rem 7.2rem 14rem;
+}
+.equipment__heading {
+  margin-bottom: 6.4rem;
+}
+.equipment__en {
+  margin-bottom: 2.4rem;
+  font-family: var(--font-en);
+  font-size: 2.6rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: .05em;
+}
+.equipment__title {
+  margin: 0;
+  font-size: 4.8rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: .05em;
+}
+.equipment__lead {
+  margin-top: 2rem;
+  color: var(--color-text);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2;
+  letter-spacing: .05em;
+}
+/* LIST */
+.equipment__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3.2rem;
+}
+.equipment__item {
+  min-width: 0;
+}
+/* IMAGE */
+.equipment__image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.5 / 1;
+  overflow: hidden;
+}
+.equipment__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* INFORMATION */
+.equipment__info {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.8rem;
+  padding-top: 2rem;
+}
+.equipment__number {
+  flex-shrink: 0;
+  color: var(--color-main);
+  font-family: var(--font-en);
+  font-size: 4.4rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: .04em;
+}
+.equipment__name {
+  padding-top: .1rem;
+}
+
+.equipment__name h3 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: .05em;
+}
+.equipment__name p {
+  margin-top: .6rem;
+  color: var(--color-text);
+  font-family: var(--font-en);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: .05em;
+}
+/* ========================================
+   EQUIPMENT VISUAL
+======================================== */
+.equipment-visual {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.equipment-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* ========================================
+   WORKS
+======================================== */
+.works {
+  position: relative;
+  width: 100%;
+  min-height: 78rem;
+  color: var(--color-main);
+  overflow: hidden;
+}
+/* BACKGROUND MOVIE */
+.works__movie {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.works__video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform: translate(-50%, -50%);
+}
+.works__inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 12rem 6.4rem 13.2rem;
+}
+.works__heading {
+  margin-bottom: 6rem;
+}
+.works__en {
+  margin-bottom: 4rem;
+  font-family: var(--font-en);
+  font-size: 2.6rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: .05em;
+}
+.works__title {
+  margin: 0;
+  font-size: 4.8rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: .05em;
+}
+.works__lead {
+  margin-top: 2.4rem;
+  color: var(--color-text);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2;
+  letter-spacing: .05em;
+}
+.works__lead p + p {
+  margin-top: .5rem;
+}
+/* WORKS LIST */
+.works__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.4rem;
+}
+.works__item {
+  margin: 0;
+}
+.works__image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+.works__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.works__caption {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding-top: 2rem;
+  margin-left: 0.6rem;
+  color: var(--color-text);
+}
+.works__caption-ja {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: .05em;
+}
+.works__caption-en {
+  font-family: var(--font-en);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: .05em;
+}
+/* ========================================
+   CONTACT
+======================================== */
+.contact {
+  position: relative;
+  width: 100%;
+  min-height: 72rem;
+  color: var(--color-main);
+  background: #fff;
+  overflow: hidden;
+}
+/* BACKGROUND */
+.contact__bg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 0;
+  /*
+   * 画像を右側へ寄せることで、
+   * 書き出し画像で不足している左側の白余白を
+   * セクションの白背景で補う
+   */
+  width: 92%;
+  height: 100%;
+}
+.contact__bg img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+}
+/* CONTENTS */
+.contact__inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 72rem;
+  padding: 11.2rem 6.4rem 9.6rem;
+}
+.contact__heading {
+  margin-bottom: 9.6rem;
+}
+.contact__en {
+  margin-bottom: 2.8rem;
+  font-family: var(--font-en);
+  font-size: 2.6rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: .05em;
+}
+.contact__title {
+  margin: 0;
+  font-size: 4.8rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: .05em;
+}
+.contact__body {
+  display: block;
+  width: 42rem;
+  padding: 0;
+  border: none;
+}
+.contact__tel {
+  width: 100%;
+}
+
+.contact__tel-number {
+  display: flex;
+  align-items: baseline;
+  gap: .4rem;
+  width: fit-content;
+  color: var(--color-main);
+  font-family: var(--font-en);
+  font-size: 5.4rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: .025em;
+  white-space: nowrap;
+  transition: opacity .3s ease;
+}
+.contact__tel-number:hover {
+  opacity: .65;
+}
+.contact__tel-prefix {
+  font-size: 4rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: .02em;
+}
+.contact__hours {
+  margin-top: 1.2rem;
+  color: var(--color-text);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: .04em;
+}
+.contact__button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24rem;
+  height: 6.4rem;
+  margin-top: 4.6rem;
+  padding: 0 6.4rem 0 1.6rem;
+  border: none;
+  color: var(--color-white);
+  background: var(--color-main);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: .05em;
+  transition:
+    opacity .3s ease,
+    transform .3s ease;
+}
+.contact__button::before {
+  display: none;
+}
+.contact__button:hover {
+  color: var(--color-white);
+  background: var(--color-main);
+  opacity: .8;
+}
+.contact__button-arrow {
+  position: absolute;
+  top: 50%;
+  right: 1.8rem;
+  display: block;
+  font-family: var(--font-en);
+  font-size: 2rem;
+  font-weight: 300;
+  line-height: 1;
+  transform: translateY(-52%);
+}
+/* ========================================
+   ACCESS MAP
+======================================== */
+.access {
+  position: relative;
+  width: 100%;
+  background: #f1eeee;
+  overflow: hidden;
+}
+
+.access__inner {
+  position: relative;
+  width: 100%;
+  min-height: 58rem;
+  padding: 10rem 6.4rem 11rem;
+}
+
+.access__title {
+  position: absolute;
+  top: 10rem;
+  left: 6.4rem;
+  z-index: 1;
+  margin: 0;
+  color: var(--color-main);
+  font-family: var(--font-en);
+  font-size: 2.6rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: .08em;
+  white-space: nowrap;
+}
+
+.access__map {
+  width: min(64rem, calc(100% - 32rem));
+  height: 31rem;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.access__map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+
+/* ========================================
+   ACCESS MAP PC SMALL
+   1101px～1300px
+======================================== */
+@media (min-width: 1101px) and (max-width: 1300px) {
+  .access__inner {
+    min-height: 54rem;
+    padding: 8rem 5rem 9rem;
+  }
+
+  .access__title {
+    top: 8rem;
+    left: 5rem;
+    font-size: 2.2rem;
+  }
+
+  .access__map {
+    width: min(58rem, calc(100% - 26rem));
+    height: 30rem;
+    margin-right: 0;
+    margin-left: auto;
+  }
+}
 
 /* ========================================
    TABLET
@@ -512,12 +1003,6 @@ main {
     width: 30rem;
   }
 
-  /*
-   * 以前の見た目：
-   * clamp(5rem, 6.5vw, 7rem) × scale(12)
-   *
-   * 大きな文字を縮小表示する方式へ変更
-   */
   .fv__title {
     top: 45%;
     left: 52%;
@@ -561,6 +1046,161 @@ main {
   .philosophy__text {
     font-size: 1.4rem;
     line-height: 2;
+  }
+
+  /* SERVICE */
+  .service {
+    grid-template-columns: 60% 40%;
+  }
+
+  .service__contents-inner {
+    padding: 4rem 7%;
+  }
+
+  .service__en {
+    margin-bottom: 2.8rem;
+    font-size: 2rem;
+  }
+
+  .service__title {
+    font-size: clamp(2.6rem, 3.4vw, 3.8rem);
+    line-height: 1.5;
+  }
+
+  .service__text {
+    margin-top: 2.8rem;
+    font-size: 1.3rem;
+    line-height: 1.9;
+  }
+  /* Equipment */
+  .equipment__inner {
+    padding: 7rem 5rem 6.5rem;
+  }
+
+  .equipment__heading {
+    margin-bottom: 4.5rem;
+  }
+
+  .equipment__en {
+    margin-bottom: 2rem;
+    font-size: 2.2rem;
+  }
+
+  .equipment__title {
+    font-size: clamp(3.2rem, 4vw, 4rem);
+  }
+
+  .equipment__lead {
+    margin-top: 1.8rem;
+    font-size: 1.4rem;
+  }
+
+  .equipment__list {
+    gap: 1.6rem;
+  }
+
+  .equipment__info {
+    gap: 1.2rem;
+    padding-top: 1.6rem;
+  }
+
+  .equipment__number {
+    font-size: 2.6rem;
+  }
+
+  .equipment__name h3 {
+    font-size: 1.6rem;
+  }
+
+  .equipment__name p {
+    font-size: 1rem;
+    letter-spacing: .1em;
+  }
+  /* WORKS */
+  .works {
+    min-height: 68rem;
+  }
+
+  .works__inner {
+    padding: 8rem 5rem 7rem;
+  }
+
+  .works__heading {
+    margin-bottom: 4.5rem;
+  }
+
+  .works__en {
+    margin-bottom: 2rem;
+    font-size: 2.2rem;
+  }
+
+  .works__title {
+    font-size: clamp(3.2rem, 4vw, 4rem);
+  }
+
+  .works__lead {
+    margin-top: 1.8rem;
+    font-size: 1.4rem;
+  }
+
+  .works__list {
+    gap: 1.6rem;
+  }
+
+  .works__caption {
+    gap: .8rem;
+    padding-top: 1.4rem;
+  }
+
+  .works__caption-ja {
+    font-size: 1.3rem;
+  }
+
+  .works__caption-en {
+    font-size: .9rem;
+  }
+  /* CONTACT */
+  .contact__body {
+    width: 38rem;
+    margin-top: 5.5rem;
+  }
+
+  .contact__tel-number {
+    font-size: 3.4rem;
+  }
+
+  .contact__tel-prefix {
+    font-size: 1.8rem;
+  }
+
+  .contact__hours {
+    margin-top: 1rem;
+    font-size: 1rem;
+  }
+
+  .contact__button {
+    width: 18rem;
+    height: 5.2rem;
+    margin-top: 3rem;
+    font-size: 1.2rem;
+  }
+  /* ACCESS MAP */
+  .access__inner {
+    min-height: 0;
+    padding: 8rem 5rem 9rem;
+  }
+
+  .access__title {
+    position: static;
+    margin: 0 0 4rem;
+    font-size: 2.2rem;
+  }
+
+  .access__map {
+    width: 100%;
+    max-width: 64rem;
+    height: 30rem;
+    margin: 0 auto;
   }
 }
 
@@ -736,10 +1376,6 @@ main {
     width: 16rem;
   }
 
-  /*
-   * 以前：
-   * clamp(3.5rem, 10vw, 5rem) × scale(14)
-   */
   .fv__title {
     top: 45%;
     left: 50%;
@@ -811,6 +1447,319 @@ main {
   .philosophy__text p + p {
     margin-top: 1em;
   }
+
+  /* SERVICE */
+  .service {
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 4rem;
+  }
+
+  .service__contents {
+    order: 1;
+  }
+
+  .service__image {
+    order: 2;
+  }
+
+  .service__contents-inner {
+    padding: 4rem 2rem;
+  }
+
+  .service__en {
+    margin-bottom: 2.8rem;
+    font-size: 1.8rem;
+    letter-spacing: .18em;
+  }
+
+  .service__title {
+    font-size: clamp(3rem, 9vw, 4rem);
+    line-height: 1.45;
+    letter-spacing: .03em;
+  }
+
+  .service__text {
+    margin-top: 3rem;
+    font-size: 1.3rem;
+    line-height: 2;
+  }
+
+  .service__image img {
+    width: 100%;
+    height: auto;
+  }
+  /* EQUIPMENT */
+  .equipment__inner {
+    padding: 6rem 2rem;
+  }
+
+  .equipment__heading {
+    margin-bottom: 4rem;
+  }
+
+  .equipment__en {
+    margin-bottom: 2.4rem;
+    font-size: 1.8rem;
+    letter-spacing: .18em;
+  }
+
+  .equipment__title {
+    font-size: clamp(3rem, 8.5vw, 4rem);
+    line-height: 1.5;
+    letter-spacing: .04em;
+  }
+
+  .equipment__lead {
+    margin-top: 2rem;
+    font-size: 1.3rem;
+    line-height: 2;
+  }
+
+  .equipment__list {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+  }
+
+  .equipment__image {
+    aspect-ratio: 1.5 / 1;
+  }
+
+  .equipment__info {
+    gap: 1.5rem;
+    padding-top: 1.6rem;
+  }
+
+  .equipment__number {
+    font-size: 2.8rem;
+  }
+
+  .equipment__name h3 {
+    font-size: 1.7rem;
+  }
+
+  .equipment__name p {
+    margin-top: .5rem;
+    font-size: 1rem;
+  }
+  /* WORKS */
+  .works {
+    min-height: auto;
+  }
+  .works__inner {
+    padding: 6rem 2rem 6rem;
+  }
+
+  .works__heading {
+    margin-bottom: 4rem;
+  }
+
+  .works__en {
+    margin-bottom: 2.4rem;
+    font-size: 1.8rem;
+    letter-spacing: .18em;
+  }
+
+  .works__title {
+    font-size: clamp(3rem, 8.5vw, 4rem);
+    line-height: 1.5;
+    letter-spacing: .04em;
+  }
+
+  .works__lead {
+    margin-top: 2rem;
+    font-size: 1.3rem;
+    line-height: 2;
+  }
+
+  .works__list {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+  }
+
+  .works__image {
+    aspect-ratio: 16 / 9;
+  }
+
+  .works__caption {
+    gap: 1rem;
+    padding-top: 1.4rem;
+  }
+
+  .works__caption-ja {
+    font-size: 1.4rem;
+  }
+
+  .works__caption-en {
+    font-size: 1rem;
+  }
+  .contact {
+    position: relative;
+    width: 100%;
+    min-height: 0;
+    background: #fff;
+    overflow: hidden;
+  }
+  /* 背景画像 */
+  .contact__bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .contact__bg img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    /*
+     * スマホでは画像の左寄りを使用。
+     * 重機がタイトルに被りすぎない位置へ調整
+     */
+    object-position: 42% center;
+  }
+  /* 左側に白いグラデーションを追加 */
+  .contact::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(
+        90deg,
+        rgba(255,255,255,.95) 0%,
+        rgba(255,255,255,.88) 18%,
+        rgba(255,255,255,.55) 38%,
+        rgba(255,255,255,.12) 58%,
+        rgba(255,255,255,0) 72%
+      );
+  }
+  .contact__inner {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    min-height: 0;
+    padding: 4rem 2rem;
+  }
+  .contact__heading {
+    width: 100%;
+    margin: 0;
+  }
+  .contact__en {
+    margin: 0 0 3rem;
+    font-size: 1.8rem;
+    line-height: 1;
+    letter-spacing: .12em;
+  }
+  .contact__title {
+    width: 100%;
+    max-width: 32rem;
+    margin: 0;
+    font-size: clamp(3rem, 8.5vw, 4rem);
+    word-break: keep-all;
+    overflow-wrap: normal;
+  }
+  .contact__body {
+    display: block;
+    width: 100%;
+    margin-top: 4rem;
+    padding: 0;
+    border: none;
+  }
+  .contact__tel {
+    width: 100%;
+  }
+  .contact__tel-number {
+    display: flex;
+    align-items: baseline;
+    gap: .5rem;
+    width: fit-content;
+    color: var(--color-main);
+    font-family: var(--font-en);
+    font-size: 3.5rem;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: .01em;
+    white-space: nowrap;
+  }
+  .contact__tel-prefix {
+    flex-shrink: 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1;
+  }
+
+  .contact__hours {
+    margin-top: 1.2rem;
+
+    color: var(--color-text);
+    font-size: 1.05rem;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: .02em;
+
+    white-space: nowrap;
+  }
+  .contact__button {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 20rem;
+    height: 5.6rem;
+
+    margin-top: 4rem;
+    padding: 0 4rem 0 2rem;
+
+    border: none;
+
+    color: #fff;
+    background: var(--color-main);
+
+    font-size: 1.3rem;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: .05em;
+  }
+
+  .contact__button::before {
+    display: none;
+  }
+
+  .contact__button-arrow {
+    position: absolute;
+    top: 50%;
+    right: 1.8rem;
+    font-size: 1.8rem;
+    line-height: 1;
+    transform: translateY(-50%);
+  }
+  /* ACCESS MAP */
+  .access__inner {
+    min-height: 0;
+    padding: 6rem 2rem 7rem;
+  }
+
+  .access__title {
+    position: static;
+    margin: 0 0 3rem;
+    font-size: 1.8rem;
+    letter-spacing: .1em;
+  }
+
+  .access__map {
+    width: 100%;
+    height: 28rem;
+    margin: 0;
+  }
 }
 
 
@@ -843,9 +1792,6 @@ main {
     width: 14rem;
   }
 
-  /*
-   * 元の3.3rem × scale(14) = 46.2rem相当
-   */
   .fv__title {
     font-size: 46.2rem;
   }
@@ -871,8 +1817,113 @@ main {
     width: 90%;
     font-size: 1.2rem;
   }
-}
 
+  .service__contents-inner {
+    padding-right: 1.8rem;
+    padding-left: 1.8rem;
+  }
+
+  .service__en {
+    font-size: 1.6rem;
+  }
+
+  .service__title {
+    font-size: 2.8rem;
+  }
+
+  .service__text {
+    font-size: 1.2rem;
+  }
+  /* EQUIPMENT */
+  .equipment__inner {
+    padding-right: 1.8rem;
+    padding-left: 1.8rem;
+  }
+
+  .equipment__en {
+    font-size: 1.6rem;
+  }
+
+  .equipment__title {
+    font-size: 2.8rem;
+  }
+
+  .equipment__lead {
+    font-size: 1.2rem;
+  }
+  /* WORKS */
+  .works__inner {
+    padding-right: 1.8rem;
+    padding-left: 1.8rem;
+  }
+
+  .works__en {
+    font-size: 1.6rem;
+  }
+
+  .works__title {
+    font-size: 2.8rem;
+  }
+
+  .works__lead {
+    font-size: 1.2rem;
+  }
+  .contact {
+    min-height: 68rem;
+  }
+
+  .contact__inner {
+    min-height: 68rem;
+    padding: 5rem 2.4rem 4.5rem;
+  }
+
+  .contact__bg img {
+    object-position: 44% center;
+  }
+
+  .contact__en {
+    margin-bottom: 2.5rem;
+    font-size: 1.6rem;
+  }
+
+  .contact__title {
+    max-width: 28rem;
+    font-size: 2.8rem;
+    line-height: 1.55;
+  }
+
+  .contact__body {
+    margin-top: 7rem;
+  }
+
+  .contact__tel-number {
+    font-size: 3.1rem;
+  }
+
+  .contact__tel-prefix {
+    font-size: 1.4rem;
+  }
+
+  .contact__hours {
+    font-size: 1rem;
+  }
+
+  .contact__button {
+    width: 18rem;
+    height: 5.2rem;
+    margin-top: 3.5rem;
+    font-size: 1.2rem;
+  }
+  /* ACCESS MAP */
+  .access__inner {
+    padding-right: 1.8rem;
+    padding-left: 1.8rem;
+  }
+
+  .access__map {
+    height: 25rem;
+  }
+}
 
 /* ========================================
    MENU OPEN
